@@ -1,0 +1,12 @@
+%TF.GenerationSoftware,SynthPSU,GerberGen,1.0*%
+%TF.CreationDate,2026-03-04T08:43:30*%
+%TF.ProjectId,synth-psu,synth-psu,rev1*%
+%TF.FileFunction,Legend,Bot*%
+%TF.FilePolarity,Positive*%
+%FSLAX46Y46*%
+%MOMM*%
+%LPD*%
+%ADD10C,0.150000*%
+D10*
+G01*
+M02*
